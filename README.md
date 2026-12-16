@@ -1,63 +1,31 @@
-<h1 align="center">Kiara Summers</h1>
-<h3 align="center">Cybersecurity | Technical Operations | System Reliability</h3>
+<img src="./digital-rose.png" width="100%" alt="Kiara in Tech — Kiara Summers | Cybersecurity and Technical Operations">
 
----
+## About me
 
-## 👩🏽‍💻 About Me
+When a support ticket comes in, one of my first questions is **who else is seeing this?** I use Zendesk and BigQuery to investigate issues, look for patterns, and explain my findings to the teams involved.
 
-I'm a Computer Science student at Southern New Hampshire University,
-specializing in Cybersecurity and Defense, with a professional
-background in technical support, troubleshooting, and data investigation.
+I’m pursuing a B.S. in Computer Science at Southern New Hampshire University with a concentration in Cybersecurity and Defense. I’m learning how to use Python and SQL to spot service problems earlier.
 
-My interests include cybersecurity, cloud infrastructure, incident
-management, automation, and system reliability.
+<img src="./tools.svg" width="390" alt="Tools I use and study — BigQuery, Zendesk, Python and SQL">
 
-I'm building this portfolio to document my technical development
-and demonstrate practical solutions to real-world technology challenges.
+## Featured project
 
-## 🎓 Education
+<img src="./streamguard.svg" width="100%" alt="StreamGuard — Streaming incident simulator, in development">
 
-- B.S. Computer Science — In Progress
-- Concentration in Cybersecurity and Defense
-- Southern New Hampshire University
+**Can a healthy-looking average hide a playback problem?** In this simulation, 8 out of 100 TV streams fail while only 2 out of 200 mobile streams fail. Together, the failure rate is 3.33%. That falls below the 5% alert threshold, even though TV failures hit 8%.
 
-## 🛠️ Technical Experience
+StreamGuard uses Python and SQLite to group fictional playback records by device and minute. My next step is to explore when two consecutive alerts should count as a single incident.
 
-- Technical Troubleshooting
-- Incident Investigation
-- Google BigQuery
-- Zendesk
-- Knowledge Management
-- Cross-Functional Collaboration
+## What I’m learning
 
-## 📚 Currently Learning
+- **CompTIA A+** — Studying hardware, networking, and troubleshooting.
+- **Linux and cloud infrastructure** — Exploring how services run and how to investigate failures.
+- **Certification goals** — Network+, Security+, and AWS Certified Solutions Architect – Associate.
 
-- Python
-- SQL
-- Linux
-- Network Infrastructure
-- Cloud Computing
-- Cybersecurity Fundamentals
+## Projects on my roadmap
 
-## 🏆 Certification Roadmap
-
-- [ ] CompTIA A+ — Currently Studying
-- [ ] CompTIA Network+
-- [ ] CompTIA Security+
-- [ ] AWS Certified Solutions Architect – Associate
-
-## 🚀 Portfolio Projects
-
-| Project | Focus | Status |
-|---------|-------|--------|
-| StreamGuard | Streaming Reliability & Incident Management | In Development |
-| IT Help Desk Simulator | Technical Support | Planned |
-| Python Log Analyzer | Automation | Planned |
-| Security Monitoring Dashboard | Cybersecurity | Planned |
-
----
-
-### Professional Mission
-
-To build reliable, secure, and efficient technology systems
-while continuously expanding my technical expertise.
+| Project | Question I want to answer |
+| --- | --- |
+| IT help desk simulator | Which tickets need escalation first? |
+| Python log analyzer | Which errors keep coming back? |
+| Security monitoring dashboard | How can an analyst spot unusual activity quickly? |

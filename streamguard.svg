@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="142" viewBox="0 0 960 142">
+<title>StreamGuard — Streaming incident simulator</title>
+<defs><linearGradient id="base"><stop stop-color="#100c10"/><stop offset="1" stop-color="#29151d"/></linearGradient></defs>
+<rect x="1" y="1" width="958" height="140" rx="15" fill="url(#base)" stroke="#e99aaa" stroke-width="2"/>
+<text x="32" y="62" font-family="Georgia,serif" font-size="44" font-weight="bold" fill="#fff7fa">StreamGuard</text>
+<text x="34" y="105" font-family="Arial,sans-serif" font-size="25" fill="#f4d2da">Streaming incident simulator</text>
+<path d="M540 72H656L668 60 680 86 696 29 714 109 730 59 742 72H907" stroke="#ffacc1" stroke-width="4" fill="none" stroke-linejoin="round"/>
+<circle cx="907" cy="72" r="6" fill="#ffcede"/>
+</svg>

@@ -22,7 +22,7 @@ I used Python and SQLite to group simulated playback records by device and minut
 
 ## Interactive prototypes
 
-### TRACE · Digital forensics lab
+### [TRACE · Digital forensics lab](https://github.com/kisum89/TRACE)
 
 ![TRACE evidence map linking a ticket, audit log and folder snapshot to a case.](kiara-trace.svg)
 
@@ -30,7 +30,7 @@ A movie trailer disappears an hour before a screening. The editor thinks someone
 
 I worked with AI to build a practice lab where investigators compare file IDs, reconstruct a timeline and cite evidence. While testing it, I found that a missing citation could make the scoring button appear unresponsive. The revised version shows a partial score and tells the investigator exactly what’s missing.
 
-*Private training prototype · HTML, CSS and JavaScript*
+*Interactive training lab · HTML, CSS and JavaScript*
 
 ### Cinematic AI · Movie discovery
 
